@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>하루둘(Harudul) 개인정보처리방침</title>
+  <meta name="description" content="커플 전용 일정·가계부·메모·할 일·가볼 곳 공유 앱 하루둘(Harudul)의 개인정보처리방침입니다." />
+  <style>
+    :root {
+      --bg-cream: #FDF8F5;
+      --surface: #FFFFFF;
+      --surface-soft: #FDF1F4;
+      --berry: #B84A62;
+      --berry-dark: #8F3248;
+      --berry-light: #F6DCE3;
+      --border: #EFE2E5;
+      --text-primary: #2B2024;
+      --text-secondary: #5E4E53;
+      --text-muted: #87757B;
+      --radius-lg: 20px;
+      --radius-md: 12px;
+      --shadow: 0 8px 28px rgba(143, 50, 72, 0.06);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg-cream);
+      color: var(--text-primary);
+      font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .wrapper {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #FFFDFB 0%, #FCECEF 100%);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 32px 28px;
+      margin-bottom: 24px;
+      box-shadow: var(--shadow);
+    }
+
+    .badge {
+      display: inline-block;
+      background-color: var(--berry-light);
+      color: var(--berry-dark);
+      font-size: 0.8125rem;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+      letter-spacing: 0.02em;
+    }
+
+    .hero h1 {
+      margin: 0 0 14px;
+      font-size: clamp(1.5rem, 3.6vw, 2rem);
+      line-height: 1.3;
+      color: var(--text-primary);
+      letter-spacing: -0.02em;
+    }
+
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 18px;
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      margin-bottom: 16px;
+    }
+
+    .meta strong {
+      color: var(--berry-dark);
+      font-weight: 600;
+    }
+
+    .intro {
+      margin: 0;
+      font-size: 0.96rem;
+      color: var(--text-secondary);
+    }
+
+    main {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    section.card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 26px 26px;
+      box-shadow: var(--shadow);
+    }
+
+    section.card h2 {
+      margin: 0 0 14px;
+      font-size: 1.15rem;
+      line-height: 1.4;
+      color: var(--berry-dark);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    section.card h2 .num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background-color: var(--surface-soft);
+      color: var(--berry);
+      font-size: 0.85rem;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    p {
+      margin: 0 0 12px;
+      font-size: 0.96rem;
+      color: var(--text-primary);
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul, ol {
+      margin: 8px 0 0;
+      padding-left: 20px;
+      font-size: 0.95rem;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.86em;
+      background-color: var(--surface-soft);
+      color: var(--berry-dark);
+      padding: 2px 6px;
+      border-radius: 6px;
+      word-break: break-word;
+    }
+
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin-top: 14px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+      min-width: 520px;
+    }
+
+    thead th {
+      background-color: var(--surface-soft);
+      color: var(--berry-dark);
+      font-weight: 700;
+      text-align: left;
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    tbody td {
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+      color: var(--text-primary);
+    }
+
+    tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    tbody td:first-child {
+      font-weight: 600;
+      color: var(--berry-dark);
+      white-space: nowrap;
+    }
+
+    .highlight-box {
+      background-color: var(--surface-soft);
+      border-left: 4px solid var(--berry);
+      border-radius: 0 var(--radius-md) var(--radius-md) 0;
+      padding: 14px 16px;
+      margin-top: 12px;
+      font-size: 0.94rem;
+    }
+
+    .contact-card {
+      background: linear-gradient(135deg, #FFFDFB 0%, #FDF1F4 100%);
+      border: 1px solid var(--berry-light);
+      border-radius: var(--radius-md);
+      padding: 16px 18px;
+      margin-top: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .contact-label {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      font-weight: 600;
+    }
+
+    .contact-link {
+      color: var(--berry-dark);
+      font-weight: 700;
+      text-decoration: none;
+      border-bottom: 1.5px solid var(--berry-light);
+      padding-bottom: 2px;
+      word-break: break-all;
+    }
+
+    .contact-link:hover {
+      border-bottom-color: var(--berry);
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 32px;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    @media (max-width: 600px) {
+      .wrapper {
+        padding: 20px 14px 48px;
+      }
+
+      .hero,
+      section.card {
+        padding: 20px 18px;
+        border-radius: 16px;
+      }
+
+      table {
+        font-size: 0.86rem;
+      }
+
+      thead th,
+      tbody td {
+        padding: 10px 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+    <header class="hero">
+      <span class="badge">Harudul Privacy Policy</span>
+      <h1>하루둘(Harudul) 개인정보처리방침</h1>
+      <div class="meta">
+        <span><strong>시행일:</strong> 2026년 11월 27일</span>
+        <span><strong>적용 앱:</strong> 하루둘 (<code>com.harudul.app</code>)</span>
+      </div>
+      <p class="intro">
+        하루둘(이하 &ldquo;서비스&rdquo;)은 이용자의 개인정보를 소중히 보호하며,
+        「개인정보 보호법」 및 Google Play 사용자 데이터 정책을 준수합니다.
+      </p>
+    </header>
+
+    <main>
+      <section class="card" id="section-1">
+        <h2><span class="num">1</span>수집하는 개인정보 항목 및 수집 방법</h2>
+        <p>
+          서비스는 커플 전용 일정·가계부·메모·할 일·가볼 곳 공유 기능을 제공하기 위해 최소한의 정보만 수집합니다.
+        </p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>구분</th>
+                <th>수집 항목</th>
+                <th>수집 방법</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>회원 인증 정보</td>
+                <td>이메일 주소, 표시 이름(애칭), Firebase 사용자 고유 식별자(UID)</td>
+                <td>Google 로그인 또는 이메일 회원가입 시</td>
+              </tr>
+              <tr>
+                <td>커플 공간 데이터</td>
+                <td>파트너 애칭, 기념일, 일정, 가계부 내역, 할 일, 메모, 가볼 곳, 실시간 상태 메시지, 포토 위젯 사진</td>
+                <td>이용자가 앱에 직접 입력·업로드 시</td>
+              </tr>
+              <tr>
+                <td>선택 연동 정보</td>
+                <td>개인 Google Apps Script 웹 앱 URL</td>
+                <td>이용자가 설정에서 직접 입력 시 (기기 내 로컬 저장)</td>
+              </tr>
+              <tr>
+                <td>안정성 진단 정보</td>
+                <td>앱 비정상 종료(크래시) 로그, 기기 모델/OS 버전</td>
+                <td>Firebase Crashlytics 자동 수집 (개인 식별 정보 미포함)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="card" id="section-2">
+        <h2><span class="num">2</span>개인정보의 이용 목적</h2>
+        <ol>
+          <li><strong>회원 인증 및 2인 전용 커플 방 매칭:</strong> 인증된 사용자 2명만 초대 코드를 통해 하나의 커플 공간에 접근하도록 보안 통제</li>
+          <li><strong>실시간 커플 데이터 동기화:</strong> 두 사람의 일정, 가계부, 할 일, 메모, 가볼 곳, 포토 위젯을 실시간으로 동기화</li>
+          <li><strong>서비스 품질 및 안정성 개선:</strong> 앱 오류 원인 파악 및 크래시 수정</li>
+        </ol>
+      </section>
+
+      <section class="card" id="section-3">
+        <h2><span class="num">3</span>민감 권한(결제 알림 접근 권한) 처리 안내</h2>
+        <p>
+          하루둘은 가계부 입력 편의를 위해 선택적으로 안드로이드 <strong>알림 접근 권한(<code>NotificationListenerService</code>)</strong>을 사용합니다.
+        </p>
+        <div class="highlight-box">
+          <ul>
+            <li><strong>수집·판독 대상:</strong> 국내 카드사·은행·간편결제 앱에서 수신되는 <strong>결제 승인 알림 텍스트만</strong> 선별 인식합니다.</li>
+            <li><strong>처리 방식 (100% 기기 내 처리):</strong> 알림 텍스트는 오직 사용자 기기 내부 메모리에서만 파싱되어 가계부 입력 화면을 미리 채우는 데 사용되며, <strong>외부 제3자 서버로 전송하거나 별도 저장하지 않습니다.</strong></li>
+            <li><strong>동의 및 철회:</strong> 사용자가 앱 내 명시적 고지 다이얼로그에 동의하고 시스템 권한을 직접 허용한 경우에만 동작하며, 앱 설정 또는 안드로이드 시스템 설정에서 언제든 즉시 철회할 수 있습니다.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="card" id="section-4">
+        <h2><span class="num">4</span>개인정보의 보유·이용 기간 및 파기 절차</h2>
+        <ul>
+          <li>이용자의 개인정보는 서비스 이용 기간 동안 안전하게 보관됩니다.</li>
+          <li>이용자는 앱 내 <code>설정 &gt; 계정 및 데이터 영구 삭제</code> 메뉴를 통해 언제든지 직접 계정을 삭제할 수 있습니다.</li>
+          <li>
+            영구 삭제 요청 시 다음 데이터가 즉시 파기됩니다:
+            <ol>
+              <li>커플 방에서 본인 멤버 정보 제거 (커플 방의 마지막 1명인 경우 해당 커플 방 및 모든 하위 데이터 — 일정, 가계부, 할 일, 메모, 가볼 곳, 포토 위젯, 초대 코드 — 전체 영구 삭제)</li>
+              <li>Firestore <code>users/{uid}</code> 사용자 문서 삭제</li>
+              <li>Firebase Authentication 계정 삭제</li>
+              <li>기기 내 Room DB, DataStore 환경설정, 포토 위젯 캐시 파일 완전 초기화</li>
+            </ol>
+          </li>
+        </ul>
+      </section>
+
+      <section class="card" id="section-5">
+        <h2><span class="num">5</span>개인정보의 제3자 제공 및 처리 위탁</h2>
+        <ul>
+          <li>하루둘은 이용자의 개인정보를 광고 목적이나 외부 제3자에게 판매·제공하지 않습니다.</li>
+          <li>
+            원활한 서비스 인프라 제공을 위해 아래 클라우드 서비스를 이용합니다:
+            <ul>
+              <li><strong>Google Firebase</strong> (Firebase Authentication, Cloud Firestore, Firebase Crashlytics) — 인증, 데이터 동기화 및 크래시 진단</li>
+            </ul>
+          </li>
+        </ul>
+      </section>
+
+      <section class="card" id="section-6">
+        <h2><span class="num">6</span>이용자의 권리 및 행사 방법</h2>
+        <p>
+          이용자는 언제든지 앱 내에서 본인의 정보를 조회·수정하거나, 가계부 데이터를 CSV 파일로 내보낼 수 있으며, 커플 연결 해제 및 계정 영구 삭제를 직접 실행할 수 있습니다.
+        </p>
+      </section>
+
+      <section class="card" id="section-7">
+        <h2><span class="num">7</span>개인정보 보호 문의처</h2>
+        <p>
+          개인정보 보호 관련 문의, 열람·정정·삭제 요청은 아래 이메일로 연락해 주시면 신속히 안내해 드리겠습니다.
+        </p>
+        <div class="contact-card">
+          <span class="contact-label">문의 이메일</span>
+          <a class="contact-link" href="mailto:wndmsgur96@gmail.com">wndmsgur96@gmail.com</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      &copy; 2026 하루둘(Harudul). All rights reserved.
+    </footer>
+  </div>
+</body>
+</html>
